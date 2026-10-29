@@ -1,0 +1,50 @@
+# One place for every choice that used to be hard-coded in the San Diego scripts.
+# Change a value here, not in the code, and note the change in notes/decisions.md.
+
+sample:
+  start: "2019-01-01"
+  end: "2025-12-31"
+  price_start: "2018-01-01"      # need ~250 trading days before the first event
+  price_end: "2026-03-31"        # need t0+10 after the last event
+
+universe:
+  # SD study kept 2834, 2835, 2836, 3841, 3826, 8071. National default is drug developers only;
+  # add device / lab SICs back if the topic needs them.
+  sic_codes: ["2834", "2835", "2836", "8731"]
+  states: []                     # empty = all US states; e.g. ["CA"] to rebuild a regional subsample
+  exclude_ciks: []
+  exclude_names: []
+
+filings:
+  forms: ["8-K", "8-K/A"]
+  supporting_forms: ["10-K"]     # pulled for firm characteristics, not as events
+  text_items: ["1.01", "2.02", "5.02", "7.01", "8.01"]
+
+classify:
+  model: "claude-haiku-4-5-20251001"   # same model as the SD study so the kappa carries over; re-run validate if changed
+  prompt: "prompts/classify_8k.txt"
+  max_chars: 1500
+  labels: ["CLINICAL", "REGULATORY", "PRESENTATION", "OTHER"]
+  items: ["7.01", "8.01"]
+
+event_study:
+  benchmarks: ["SPY", "XBI"]     # market model factor; SPY matches the SD study, XBI is the sector robustness check
+  market: "SPY"
+  estimation_window: [250, 31]   # [t0-250, t0-31]
+  min_estimation_days: 100
+  zero_return_window: 60
+  zero_return_threshold: 0.20
+  min_post_days: 11
+  windows:
+    car_leak: [-10, -2]
+    car_event: [0, 1]
+    car_drift: [2, 10]
+    car_aux: [-1, 1]
+  panel_range: [-10, 10]
+  main_labels: ["CLINICAL", "EARNINGS", "REGULATORY"]
+  label_priority: ["CLINICAL", "REGULATORY", "EARNINGS", "PRESENTATION", "OTHER"]
+
+placebo:
+  seed: 20260901
+  draws_per_event: 20
+  exclusion_radius: 5
