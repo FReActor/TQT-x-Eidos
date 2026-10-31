@@ -1,0 +1,11 @@
+disease,owner,us_patients,us_patients_source,share_black,share_hispanic,race_source,share_female,sex_source,share_65_plus,age_source,share_medicaid,medicaid_source,example_drug,drug_price_usd_per_year,price_source,notes
+sickle cell disease,,,,,,,,,,,,,,,,
+lupus,,,,,,,,,,,,,,,,
+HIV,,,,,,,,,,,,,,,,
+opioid use disorder,,,,,,,,,,,,,,,,
+endometriosis,,,,,,,,,,,,,,,,
+Alzheimer disease,,,,,,,,,,,,,,,,
+obesity,,,,,,,,,,,,,,,,
+type 2 diabetes,,,,,,,,,,,,,,,,
+multiple sclerosis,,,,,,,,,,,,,,,,
+cystic fibrosis,,,,,,,,,,,,,,,,

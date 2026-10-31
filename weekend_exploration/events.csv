@@ -1,0 +1,2 @@
+person,disease,company,ticker,event_date,headline,source_url,patients_us
+example,cystic fibrosis,Vertex Pharmaceuticals,VRTX,YYYY-MM-DD,replace this row with a real announcement,https://...,
