@@ -19,7 +19,7 @@ import requests
 import yfinance as yf
 
 # SEC asks for a User-Agent with a real contact email
-HEADERS = {"User-Agent": "TQT-Eidos student research your_email@ucsd.edu"}
+HEADERS = {"User-Agent": "TQT-Eidos student research kep023@ucsd.edu"}
 BENCH = "XBI"
 OUT = Path("out")
 
