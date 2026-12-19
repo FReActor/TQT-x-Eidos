@@ -80,5 +80,4 @@ is the team's working spreadsheet and is not included yet. Python 3.10+.
 
 ## Team
 
-Charles Cheng, Keenan, Saket Bhanvadia. Built on the infrastructure of an earlier study,
-[sd_biotech_event_study](https://github.com/FReActor/sd_biotech_event_study).
+Charles Cheng, Keenan Park, Saket Bhanvadia.
