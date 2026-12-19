@@ -1,0 +1,295 @@
+drug_id,company,ticker,is_adr,note
+2019_accrufer,Shield Therapeutics,,,no US listing (AIM London)
+2019_adakveo,Novartis,NVS,1,large pharma
+2019_aklief,Galderma,,,private in 2019
+2019_balversa,Janssen (Johnson & Johnson),JNJ,0,large pharma
+2019_beovu,Novartis,NVS,1,large pharma
+2019_brukinsa,BeiGene,BGNE,1,
+2019_cablivi,Ablynx (Sanofi),SNY,1,large pharma; Ablynx acquired 2018
+2019_caplyta,Intra-Cellular Therapies,ITCI,0,acquired 2025 (J&J)
+2019_dayvigo,Eisai,,,no US exchange listing (Tokyo)
+2019_egaten,Novartis,NVS,1,large pharma
+2019_enhertu,Daiichi Sankyo / AstraZeneca,AZN,1,large pharma
+2019_evenity,Amgen (UCB partner),AMGN,0,large pharma
+2019_exem,Giskit,,,private
+2019_fetroja,Shionogi,,,no US listing (Tokyo)
+2019_fluorodopa,Feinstein Institutes,,,academic sponsor
+2019_ga68dotatoc,University of Iowa Hospitals,,,academic sponsor
+2019_givlaari,Alnylam Pharmaceuticals,ALNY,0,
+2019_ibsrela,Ardelyx,ARDX,0,
+2019_inrebic,Celgene,CELG,0,large pharma; BMS acquisition pending
+2019_jeuveau,Evolus,EOLS,0,
+2019_mayzent,Novartis,NVS,1,large pharma
+2019_nourianz,Kyowa Kirin,,,no US listing (Tokyo)
+2019_nubeqa,Bayer (Orion),,,no US exchange listing
+2019_oxbryta,Global Blood Therapeutics,GBT,0,acquired 2022 (Pfizer)
+2019_padcev,Astellas / Seagen,SGEN,0,Astellas Tokyo; Seagen acquired 2023
+2019_piqray,Novartis,NVS,1,large pharma
+2019_polivy,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2019_pretomanid,TB Alliance (Mylan licensee),,,nonprofit sponsor
+2019_reblozyl,Acceleron Pharma / Celgene,XLRN,0,Celgene (CELG) partner; Acceleron acquired 2021 (Merck)
+2019_recarbrio,Merck & Co.,MRK,0,large pharma
+2019_reyvow,Eli Lilly,LLY,0,large pharma
+2019_rinvoq,AbbVie,ABBV,0,large pharma
+2019_rozlytrek,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2019_scenesse,Clinuvel Pharmaceuticals,,,no US exchange listing (ASX)
+2019_skyrizi,AbbVie,ABBV,0,large pharma
+2019_spravato,Janssen (Johnson & Johnson),JNJ,0,large pharma; Drugs@FDA class TYPE 2 but on FDA 2019 novel list
+2019_sunosi,Jazz Pharmaceuticals (SK Biopharm licensor),JAZZ,0,sold to Axsome 2022
+2019_tissueblue,Dutch Ophthalmic Research Center,,,private
+2019_trikafta,Vertex Pharmaceuticals,VRTX,0,large pharma
+2019_turalio,Daiichi Sankyo,,,no US listing (Tokyo)
+2019_ubrelvy,Allergan,AGN,0,large pharma; AbbVie acquisition pending
+2019_vyleesi,Palatin Technologies (AMAG licensee),PTN,0,AMAG Pharmaceuticals (AMAG) held US rights
+2019_vyndaqel,Pfizer,PFE,0,large pharma
+2019_vyondys53,Sarepta Therapeutics,SRPT,0,
+2019_wakix,Harmony Biosciences,,,private at approval (IPO Aug 2020)
+2019_xcopri,SK Life Science (SK Biopharm),,,no US listing (Korea)
+2019_xenleta,Nabriva Therapeutics,NBRV,0,wound down 2023
+2019_xpovio,Karyopharm Therapeutics,KPTI,0,
+2019_zulresso,Sage Therapeutics,SAGE,0,
+2020_artesunate,Amivas,,,private
+2020_ayvakit,Blueprint Medicines,BPMC,0,acquired 2025 (Sanofi)
+2020_barhemsys,Acacia Pharma,,,no US listing (Euronext Brussels)
+2020_blenrep,GSK,GSK,1,large pharma; BLA withdrawn 2022 so not in Drugs@FDA as 2020 approval
+2020_byfavo,Acacia Pharma (Paion licensor),,,no US listing (Euronext Brussels)
+2020_cerianna,Zionexa (GE Healthcare),,,private sponsor in 2020
+2020_danyelza,Y-mAbs Therapeutics,YMAB,0,
+2020_detectnet,Curium (RadioMedix),,,private
+2020_dojolvi,Ultragenyx Pharmaceutical,RARE,0,
+2020_ebanga,Ridgeback Biotherapeutics,,,private
+2020_enspryng,Roche (Genentech) / Chugai,,,no US exchange listing
+2020_evrysdi,Roche (Genentech) / PTC Therapeutics,PTCT,0,PTC is the small partner (royalties and milestones)
+2020_ga68psma11,UCLA / UCSF,,,academic sponsor
+2020_gavreto,Blueprint Medicines (Roche partner),BPMC,0,
+2020_gemtesa,Urovant Sciences,UROV,0,acquired 2021 (Sumitomo)
+2020_imcivree,Rhythm Pharmaceuticals,RYTM,0,
+2020_inmazeb,Regeneron,REGN,0,large pharma
+2020_inqovi,Taiho Oncology / Astex (Otsuka),,,no US listing (Tokyo)
+2020_isturisa,Recordati,,,no US listing (Milan)
+2020_klisyri,Athenex (Almirall licensee),ATNX,0,Almirall Madrid; Athenex bankrupt 2023
+2020_koselugo,AstraZeneca (Merck partner),AZN,1,large pharma
+2020_lampit,Bayer,,,no US exchange listing
+2020_margenza,MacroGenics,MGNX,0,
+2020_monjuvi,MorphoSys / Incyte,MOR,1,Incyte INCY partner; MorphoSys acquired 2024 (Novartis)
+2020_nexletol,Esperion Therapeutics,ESPR,0,Nexlizet (combo) approved 2020-02-26
+2020_nurtec,Biohaven Pharmaceutical,BHVN,0,acquired 2022 (Pfizer); ticker BHVN reused by new Biohaven
+2020_olinvyk,Trevena,TRVN,0,
+2020_ongentys,Neurocrine Biosciences (Bial licensor),NBIX,0,
+2020_orgovyx,Myovant Sciences,MYOV,0,acquired 2023 (Sumitomo)
+2020_orladeyo,BioCryst Pharmaceuticals,BCRX,0,
+2020_oxlumo,Alnylam Pharmaceuticals,ALNY,0,
+2020_pemazyre,Incyte,INCY,0,
+2020_pizensy,Braintree Laboratories,,,private
+2020_qinlock,Deciphera Pharmaceuticals,DCPH,0,acquired 2024 (Ono)
+2020_retevmo,Eli Lilly (Loxo),LLY,0,large pharma
+2020_rukobia,ViiV Healthcare (GSK),GSK,1,large pharma
+2020_sarclisa,Sanofi,SNY,1,large pharma
+2020_sogroya,Novo Nordisk,NVO,1,large pharma
+2020_tabrecta,Novartis,NVS,1,large pharma
+2020_tauvid,Avid Radiopharmaceuticals (Eli Lilly),LLY,0,large pharma
+2020_tazverik,Epizyme,EPZM,0,acquired 2022 (Ipsen)
+2020_tepezza,Horizon Therapeutics,HZNP,0,acquired 2023 (Amgen)
+2020_trodelvy,Immunomedics,IMMU,0,acquired 2020 (Gilead)
+2020_tukysa,Seagen,SGEN,0,
+2020_uplizna,Viela Bio,VIE,0,acquired 2021 (Horizon)
+2020_veklury,Gilead Sciences,GILD,0,large pharma
+2020_viltepso,Nippon Shinyaku,,,no US listing (Tokyo)
+2020_vyepti,Lundbeck,,,no US listing (Copenhagen)
+2020_winlevi,Cassiopea,,,no US listing (SIX)
+2020_xeglyze,Hatchtech (Dr. Reddy's licensee),,,private sponsor
+2020_zeposia,Bristol Myers Squibb,BMY,0,large pharma
+2020_zepzelca,Jazz Pharmaceuticals (PharmaMar licensor),JAZZ,0,PharmaMar Madrid
+2020_zokinvy,Eiger BioPharmaceuticals,EIGR,0,bankrupt 2024
+2021_adbry,LEO Pharma,,,private
+2021_aduhelm,Biogen (Eisai partner),BIIB,0,large pharma
+2021_amondys45,Sarepta Therapeutics,SRPT,0,
+2021_azstarys,KemPharm (now Zevra),ZVRA,0,partner Corium/Gurnet Point (private); ticker was KMPH
+2021_besremi,PharmaEssentia,,,no US listing (Taipei)
+2021_brexafemme,Scynexis,SCYX,0,
+2021_bylvay,Albireo Pharma,ALBO,0,acquired 2023 (Ipsen)
+2021_cabenuva,ViiV Healthcare (GSK),GSK,1,large pharma
+2021_cosela,G1 Therapeutics,GTHX,0,acquired 2024 (Pharmacosmos)
+2021_cytalux,On Target Laboratories,,,private
+2021_empaveli,Apellis Pharmaceuticals,APLS,0,partner Sobi ex-US
+2021_evkeeza,Regeneron,REGN,0,large pharma
+2021_exkivity,Takeda,TAK,1,large pharma
+2021_fexinidazole,Sanofi (DNDi),SNY,1,large pharma
+2021_fotivda,AVEO Oncology,AVEO,0,acquired 2023 (LG Chem)
+2021_jemperli,GSK (Tesaro),GSK,1,large pharma; AnaptysBio (ANAB) gets royalties
+2021_kerendia,Bayer,,,no US exchange listing (OTC ADR only)
+2021_korsuva,Cara Therapeutics (Vifor partner),CARA,0,merged with Tvardi 2025
+2021_leqvio,Novartis,NVS,1,large pharma; Alnylam (ALNY) royalties
+2021_livmarli,Mirum Pharmaceuticals,MIRM,0,
+2021_livtencity,Takeda,TAK,1,large pharma
+2021_lumakras,Amgen,AMGN,0,large pharma
+2021_lupkynis,Aurinia Pharmaceuticals,AUPH,0,
+2021_lybalvi,Alkermes,ALKS,0,
+2021_nextstellis,Mayne Pharma / Mithra,,,no US listing (ASX / Euronext)
+2021_nexviazyme,Sanofi Genzyme,SNY,1,large pharma
+2021_nulibry,Origin Biosciences (BridgeBio subsidiary),BBIO,0,sold to Sentynl 2022; small product for BBIO
+2021_pepaxto,Oncopeptides,,,no US listing (Stockholm)
+2021_ponvory,Janssen (Johnson & Johnson),JNJ,0,large pharma
+2021_pylarify,Lantheus Holdings,LNTH,0,
+2021_qelbree,Supernus Pharmaceuticals,SUPN,0,
+2021_qulipta,AbbVie,ABBV,0,large pharma
+2021_rezurock,Kadmon Holdings,KDMN,0,Sanofi acquisition announced 2021-09-08 (after approval)
+2021_rybrevant,Janssen (Johnson & Johnson),JNJ,0,large pharma
+2021_rylaze,Jazz Pharmaceuticals,JAZZ,0,
+2021_saphnelo,AstraZeneca,AZN,1,large pharma
+2021_scemblix,Novartis,NVS,1,large pharma
+2021_skytrofa,Ascendis Pharma,ASND,1,
+2021_tavneos,ChemoCentryx (Vifor partner),CCXI,0,acquired 2022 (Amgen)
+2021_tepmetko,Merck KGaA (EMD Serono),,,no US listing (Frankfurt)
+2021_tezspire,Amgen / AstraZeneca,AMGN,0,large pharma
+2021_tivdak,Seagen / Genmab,SGEN,0,acquired 2023 (Pfizer); Genmab GMAB partner
+2021_truseltiq,QED Therapeutics (BridgeBio) / Helsinn,BBIO,0,Helsinn private
+2021_ukoniq,TG Therapeutics,TGTX,0,
+2021_verquvo,Merck & Co. (Bayer partner),MRK,0,large pharma
+2021_voxzogo,BioMarin Pharmaceutical,BMRN,0,
+2021_vyvgart,argenx,ARGX,1,
+2021_welireg,Merck & Co.,MRK,0,large pharma
+2021_zegalogue,Zealand Pharma,ZEAL,1,ADR delisted from Nasdaq later; Copenhagen primary
+2021_zynlonta,ADC Therapeutics,ADCT,0,Swiss; NYSE common shares (not ADR)
+2022_amvuttra,Alnylam Pharmaceuticals,ALNY,0,
+2022_briumvi,TG Therapeutics,TGTX,0,
+2022_camzyos,Bristol Myers Squibb (MyoKardia),BMY,0,large pharma
+2022_cibinqo,Pfizer,PFE,0,large pharma
+2022_daxxify,Revance Therapeutics,RVNC,0,acquired 2025 (Crown Labs)
+2022_elahere,ImmunoGen,IMGN,0,acquired 2024 (AbbVie)
+2022_elucirem,Guerbet,,,no US listing (Paris)
+2022_enjaymo,Sanofi,SNY,1,large pharma
+2022_imjudo,AstraZeneca,AZN,1,large pharma
+2022_kimmtrak,Immunocore,IMCR,1,ADS at approval
+2022_krazati,Mirati Therapeutics,MRTX,0,acquired 2024 (BMS)
+2022_lunsumio,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2022_lytgobi,Taiho Oncology (Otsuka),,,no US listing (Tokyo)
+2022_mounjaro,Eli Lilly,LLY,0,large pharma
+2022_nexobrid,MediWound (Vericel US partner),MDWD,0,Israeli; Nasdaq ordinary shares; Vericel VCEL holds North American rights
+2022_omlonti,Santen Pharmaceutical,,,no US listing (Tokyo)
+2022_opdualag,Bristol Myers Squibb,BMY,0,large pharma
+2022_pluvicto,Novartis,NVS,1,large pharma
+2022_pyrukynd,Agios Pharmaceuticals,AGIO,0,
+2022_quviviq,Idorsia,,,no US listing (SIX)
+2022_relyvrio,Amylyx Pharmaceuticals,AMLX,0,
+2022_rezlidhia,Rigel Pharmaceuticals,RIGL,0,licensed from Forma (Novo) in 2022
+2022_rolvedon,Spectrum Pharmaceuticals (Hanmi partner),SPPI,0,acquired 2023 (Assertio)
+2022_sotyktu,Bristol Myers Squibb,BMY,0,large pharma
+2022_spevigo,Boehringer Ingelheim,,,private
+2022_sunlenca,Gilead Sciences,GILD,0,large pharma
+2022_tecvayli,Janssen (Johnson & Johnson),JNJ,0,large pharma; Genmab platform
+2022_terlivaz,Mallinckrodt,MNK,0,emerged from bankruptcy 2022; stock relisted
+2022_tzield,Provention Bio,PRVB,0,acquired 2023 (Sanofi)
+2022_vabysmo,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2022_vivjoa,Mycovia Pharmaceuticals,,,private
+2022_vonjo,CTI BioPharma,CTIC,0,acquired 2023 (Sobi)
+2022_voquezna,Phathom Pharmaceuticals,PHAT,0,
+2022_vtama,Dermavant (Roivant subsidiary),ROIV,0,
+2022_xenoview,Polarean Imaging,,,no US listing (AIM London)
+2022_xenpozyme,Sanofi,SNY,1,large pharma
+2022_ztalmy,Marinus Pharmaceuticals,MRNS,0,acquired 2025 (Immedica)
+2023_agamree,Catalyst Pharmaceuticals (Santhera licensor),CPRX,0,
+2023_aphexda,BioLineRx,BLRX,1,
+2023_augtyro,Bristol Myers Squibb (Turning Point),BMY,0,large pharma
+2023_beyfortus,AstraZeneca / Sanofi,AZN,1,large pharma
+2023_bimzelx,UCB,,,no US listing (Brussels)
+2023_brenzavvy,TheracosBio,,,private
+2023_columvi,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2023_daybue,Acadia Pharmaceuticals,ACAD,0,licensed from Neuren (ASX)
+2023_defencath,CorMedix,CRMD,0,
+2023_elfabrio,Protalix BioTherapeutics (Chiesi partner),PLX,0,
+2023_elrexfio,Pfizer,PFE,0,large pharma
+2023_epkinly,Genmab / AbbVie,GMAB,1,AbbVie ABBV co-develops
+2023_exxua,Fabre-Kramer,,,private
+2023_fabhalta,Novartis,NVS,1,large pharma
+2023_filspari,Travere Therapeutics,TVTX,0,
+2023_filsuvez,Chiesi (Amryt),,,private
+2023_fruzaqla,Takeda (HUTCHMED licensor),HCM,1,HUTCHMED is the small partner; Takeda TAK holds ex-China rights
+2023_inpefa,Lexicon Pharmaceuticals,LXRX,0,
+2023_izervay,Iveric Bio (Astellas),,,acquired by Astellas July 2023 before approval
+2023_jaypirca,Eli Lilly (Loxo),LLY,0,large pharma
+2023_jesduvroq,GSK,GSK,1,large pharma
+2023_joenja,Pharming Group,PHAR,1,
+2023_lamzede,Chiesi,,,private
+2023_leqembi,Eisai / Biogen,BIIB,0,large pharma; Eisai Tokyo
+2023_litfulo,Pfizer,PFE,0,large pharma
+2023_loqtorzi,Coherus BioSciences (Junshi licensor),CHRS,0,
+2023_miebo,Bausch + Lomb (Novaliq licensor),BLCO,0,
+2023_ngenla,Pfizer (OPKO partner),PFE,0,large pharma; OPKO OPK partner
+2023_ogsiveo,SpringWorks Therapeutics,SWTX,0,acquired 2025 (Merck KGaA)
+2023_ojjaara,GSK (Sierra Oncology),GSK,1,large pharma
+2023_omvoh,Eli Lilly,LLY,0,large pharma
+2023_orserdu,Stemline (Menarini),,,private (Radius Health taken private 2022)
+2023_paxlovid,Pfizer,PFE,0,large pharma
+2023_pombiliti,Amicus Therapeutics,FOLD,0,
+2023_posluma,Blue Earth Diagnostics (Bracco),,,private
+2023_qalsody,Biogen (Ionis partner),BIIB,0,large pharma; Ionis IONS royalties
+2023_rezzayo,Cidara Therapeutics,CDTX,0,partner Melinta (private)
+2023_rivfloza,Novo Nordisk (Dicerna),NVO,1,large pharma
+2023_rystiggo,UCB,,,no US listing (Brussels)
+2023_ryzneuta,Evive Biotech,,,private
+2023_skyclarys,Reata Pharmaceuticals,RETA,0,acquired 2023 (Biogen)
+2023_sohonos,Ipsen,,,no US listing (Paris)
+2023_talvey,Janssen (Johnson & Johnson),JNJ,0,large pharma
+2023_truqap,AstraZeneca,AZN,1,large pharma
+2023_vanflyta,Daiichi Sankyo,,,no US listing (Tokyo)
+2023_velsipity,Pfizer (Arena),PFE,0,large pharma
+2023_veopoz,Regeneron,REGN,0,large pharma
+2023_veozah,Astellas,,,no US listing (Tokyo)
+2023_wainua,Ionis Pharmaceuticals (AstraZeneca partner),IONS,0,
+2023_xacduro,Innoviva (Entasis),INVA,0,
+2023_xdemvy,Tarsus Pharmaceuticals,TARS,0,
+2023_zavzpret,Pfizer (Biohaven),PFE,0,large pharma
+2023_zilbrysq,UCB (Ra Pharma),,,no US listing (Brussels)
+2023_zurzuvae,Sage Therapeutics (Biogen partner),SAGE,0,acquired 2025 (Supernus)
+2023_zynyz,Incyte,INCY,0,
+2024_alhemo,Novo Nordisk,NVO,1,large pharma
+2024_alyftrek,Vertex Pharmaceuticals,VRTX,0,large pharma
+2024_anktiva,ImmunityBio,IBRX,0,
+2024_aqneursa,IntraBio,,,private
+2024_attruby,BridgeBio Pharma,BBIO,0,
+2024_bizengri,Merus,MRUS,0,Dutch; Nasdaq common shares
+2024_cobenfy,Bristol Myers Squibb (Karuna),BMY,0,large pharma
+2024_crenessity,Neurocrine Biosciences,NBIX,0,
+2024_duvyzat,Italfarmaco,,,private
+2024_ebglyss,Eli Lilly,LLY,0,large pharma
+2024_ensacove,Xcovery (Betta Pharmaceuticals),,,no US listing (Shenzhen)
+2024_exblifep,Allecra Therapeutics,,,private
+2024_flyrcado,GE HealthCare,GEHC,0,large pharma
+2024_hympavzi,Pfizer,PFE,0,large pharma
+2024_imdelltra,Amgen,AMGN,0,large pharma
+2024_iomervu,Bracco,,,private
+2024_iqirvo,Ipsen (Genfit licensor),GNFT,1,Genfit is the small partner
+2024_itovebi,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2024_kisunla,Eli Lilly,LLY,0,large pharma
+2024_lazcluze,Janssen (Johnson & Johnson),JNJ,0,large pharma; Yuhan licensor
+2024_leqselvi,Sun Pharma,,,no US listing (India)
+2024_letybo,Hugel,,,no US listing (KOSDAQ)
+2024_livdelzi,Gilead Sciences (CymaBay),GILD,0,large pharma
+2024_lumisight,Lumicell,,,private
+2024_miplyffa,Zevra Therapeutics,ZVRA,0,
+2024_nemluvio,Galderma,,,no US listing (SIX)
+2024_niktimvo,Incyte / Syndax Pharmaceuticals,SNDX,0,Incyte INCY co-commercializes
+2024_ohtuvayre,Verona Pharma,VRNA,1,acquired 2025 (Merck)
+2024_ojemda,Day One Biopharmaceuticals,DAWN,0,
+2024_orlynvah,Iterum Therapeutics,ITRM,0,
+2024_piasky,Roche (Genentech),,,no US exchange listing (OTC ADR only)
+2024_rapiblyk,AOP Orphan,,,private
+2024_revuforj,Syndax Pharmaceuticals,SNDX,0,
+2024_rezdiffra,Madrigal Pharmaceuticals,MDGL,0,
+2024_rytelo,Geron,GERN,0,
+2024_sofdra,Botanix Pharmaceuticals,,,no US listing (ASX)
+2024_tevimbra,BeiGene,BGNE,1,now BeOne (ONC)
+2024_tryngolza,Ionis Pharmaceuticals,IONS,0,
+2024_tryvio,Idorsia,,,no US listing (SIX)
+2024_unloxcyt,Checkpoint Therapeutics,CKPT,0,acquired 2025 (Sun Pharma)
+2024_vafseo,Akebia Therapeutics,AKBA,0,
+2024_voranigo,Servier,,,private
+2024_voydeya,Alexion (AstraZeneca),AZN,1,large pharma
+2024_vyloy,Astellas,,,no US listing (Tokyo)
+2024_winrevair,Merck & Co.,MRK,0,large pharma
+2024_xolremdi,X4 Pharmaceuticals,XFOR,0,
+2024_yorvipath,Ascendis Pharma,ASND,1,
+2024_zelsuvmi,Ligand Pharmaceuticals (Novan assets),LGND,0,
+2024_zevtera,Basilea Pharmaceutica,,,no US listing (SIX)
+2024_ziihera,Jazz Pharmaceuticals (Zymeworks licensor),JAZZ,0,Zymeworks ZYME partner

@@ -1,0 +1,27 @@
+Draft 2 task A: market-model CAR[-1,+1] (+ [0,+1], [-1,+5]) vs draft-1 market-adjusted CAR (XBI benchmark)
+Estimation window trading days -150..-31, min 60 returns; small/mid-cap approvals (market_subset = 1)
+
+Events in subset: 107
+CAR_mm computed: 107  (full market model: 107, short_history fallback: 0)
+
+Compared on events with both numbers: n = 106
+  car_draft1: median +0.0287  mean +0.0924  share positive 63%
+  car_mm:     median +0.0283  mean +0.0897  share positive 61%
+  correlation(car_draft1, car_mm): 0.998
+  beta (ok rows): median 0.89, range -0.20 .. 2.30, outside 0..2.5: 1
+
+Robustness windows (market model, same events):
+  CAR[-1,+1]  n 107  median +0.0286  mean +0.0896  share positive 62%  corr with [-1,+1] 1.000
+  CAR[0,+1]   n 107  median +0.0226  mean +0.0911  share positive 60%  corr with [-1,+1] 0.986
+  CAR[-1,+5]  n 107  median +0.0325  mean +0.0857  share positive 60%  corr with [-1,+1] 0.911
+
+Filled from CRSP because Yahoo had no prices:
+  2019_xpovio              KPTI   car_mm +0.5291  flag ok
+  2019_reblozyl            XLRN   car_mm +0.0759  flag ok
+
+Spot-check Yahoo vs CRSP (same market model, Yahoo rows with CRSP prices): n = 26
+  median |gap| 0.00pp  max 0.68pp  within 1pp: 26/26  corr 1.000
+
+Events with |car_mm - car_draft1| > 5pp:
+  2021_azstarys            ZVRA   draft1 +0.478  mm +0.392  diff -0.087  beta -0.20  n_est 120  -> beta far from 1 on a large XBI move
+  2023_rezzayo             CDTX   draft1 -0.129  mm -0.194  diff -0.064  beta 0.21  n_est 120  -> beta far from 1 on a large XBI move

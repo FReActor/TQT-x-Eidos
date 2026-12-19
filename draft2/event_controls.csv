@@ -1,0 +1,108 @@
+drug_id,product_dependence,disease_group,product_dependence_note,check,source
+2019_jeuveau,1,other,First FDA-approved product of Evolus,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_zulresso,1,neuro_psych,First FDA-approved product of Sage,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_sunosi,0,neuro_psych,"Jazz already marketed Xyrem, Erwinaze, Defitelio",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_vyleesi,1,other,First FDA-approved product of Palatin (US rights licensed to AMAG),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_xpovio,1,oncology,First FDA-approved product of Karyopharm,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_xenleta,1,infectious,"First FDA-approved product of Nabriva (Sivextro US rights came later, 2020)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_ibsrela,1,other,First FDA-approved product of Ardelyx,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_reblozyl,1,heme_rare,First FDA-approved product of Acceleron (co-developed with Celgene),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_oxbryta,1,heme_rare,First FDA-approved product of Global Blood Therapeutics,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_vyondys53,0,neuro_psych,Sarepta already marketed Exondys 51 (2016),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2019_caplyta,1,neuro_psych,First FDA-approved product of Intra-Cellular,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_ayvakit,1,oncology,First FDA-approved product of Blueprint,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_tepezza,0,other,"Horizon already marketed Krystexxa, Ravicti, Procysbi and others",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_tazverik,1,oncology,First FDA-approved product of Epizyme,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_nexletol,1,other,First FDA-approved product of Esperion,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_nurtec,1,neuro_psych,First FDA-approved product of Biohaven,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_trodelvy,1,oncology,First currently marketed product of Immunomedics (older products discontinued),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_ongentys,0,neuro_psych,Neurocrine already marketed Ingrezza,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_qinlock,1,oncology,First FDA-approved product of Deciphera,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_uplizna,1,neuro_psych,First FDA-approved product of Viela Bio,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_zepzelca,0,oncology,"Jazz already marketed Xyrem, Sunosi and others",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_dojolvi,0,heme_rare,Ultragenyx already marketed Crysvita and Mepsevii,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_monjuvi,1,oncology,"First own commercial product of MorphoSys (Tremfya is J&J's, royalty only)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_evrysdi,0,neuro_psych,"PTC already marketed Emflaza; Evrysdi is Roche's, PTC gets royalties",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_olinvyk,1,other,First FDA-approved product of Trevena,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_gavreto,0,oncology,Blueprint already marketed Ayvakit (Jan 2020),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_zokinvy,1,heme_rare,First FDA-approved product of Eiger,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_danyelza,1,oncology,First FDA-approved product of Y-mAbs,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_imcivree,1,heme_rare,First FDA-approved product of Rhythm,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_orladeyo,0,heme_rare,"BioCryst already owned Rapivab (2014), small revenue",1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_klisyri,0,other,Athenex already sold generic injectables (APD division),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_margenza,1,oncology,First FDA-approved product of MacroGenics,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_orgovyx,1,oncology,First FDA-approved product of Myovant,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2020_gemtesa,1,other,First FDA-approved product of Urovant,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_lupkynis,1,other,First FDA-approved product of Aurinia,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_ukoniq,1,oncology,First FDA-approved product of TG Therapeutics,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_cosela,1,oncology,First FDA-approved product of G1 (supportive care in cancer),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_amondys45,0,neuro_psych,Sarepta already marketed Exondys 51 and Vyondys 53,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_azstarys,0,neuro_psych,"KemPharm already owned Apadaz (2018, licensed to KVK)",1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_fotivda,1,oncology,First US-approved product of AVEO,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_zegalogue,0,other,Zealand already sold V-Go insulin device (bought 2020) and had GLP-1 royalties,1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_qelbree,0,neuro_psych,"Supernus already marketed Trokendi XR, Oxtellar XR, Apokyn",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_zynlonta,1,oncology,First FDA-approved product of ADC Therapeutics,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_empaveli,1,heme_rare,First FDA-approved product of Apellis,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_pylarify,0,oncology,"Lantheus already marketed Definity, TechneLite (diagnostic imaging)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_lybalvi,0,neuro_psych,"Alkermes already marketed Vivitrol, Aristada",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_truseltiq,0,oncology,"BridgeBio already had Nulibry (Feb 2021, via Origin)",1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_brexafemme,1,infectious,First FDA-approved product of Scynexis,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_rezurock,1,heme_rare,First FDA-approved product of Kadmon (cGVHD),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_bylvay,1,heme_rare,First FDA-approved product of Albireo,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_korsuva,1,other,First FDA-approved product of Cara,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_skytrofa,1,heme_rare,First FDA-approved product of Ascendis,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_livmarli,1,heme_rare,First FDA-approved product of Mirum,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2021_tavneos,1,other,First FDA-approved product of ChemoCentryx,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_kimmtrak,1,oncology,First FDA-approved product of Immunocore,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_pyrukynd,1,heme_rare,"Agios sold Tibsovo to Servier in 2021, so Pyrukynd was its only product",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_vonjo,1,oncology,"First US-approved product of CTI (Pixuvri was EU only, divested)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_ztalmy,1,neuro_psych,First FDA-approved product of Marinus,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_voquezna,1,infectious,First FDA-approved product of Phathom (H. pylori),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_vtama,1,other,First FDA-approved product of Roivant/Dermavant,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_daxxify,0,other,Revance already distributed RHA dermal fillers (2020),1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_rolvedon,1,oncology,Spectrum sold its marketed portfolio to Acrotech in 2019 (supportive care),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_relyvrio,1,neuro_psych,First FDA-approved product of Amylyx,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_elahere,1,oncology,First FDA-approved product of ImmunoGen,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_tzield,1,other,First FDA-approved product of Provention,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_rezlidhia,0,oncology,Rigel already marketed Tavalisse,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_krazati,1,oncology,First FDA-approved product of Mirati,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_briumvi,1,neuro_psych,"TG's Ukoniq was withdrawn in 2022, so Briumvi was its only product",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2022_nexobrid,1,other,MediWound's only product (already sold in EU/Israel since 2013),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_filspari,0,other,"Travere already marketed Thiola, Chenodal",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_skyclarys,1,neuro_psych,First FDA-approved product of Reata,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_daybue,0,neuro_psych,Acadia already marketed Nuplazid,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_rezzayo,1,infectious,First FDA-approved product of Cidara,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_joenja,0,heme_rare,Pharming already marketed Ruconest,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_elfabrio,0,heme_rare,"Protalix already had Elelyso (2012, with Pfizer)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_miebo,0,other,Bausch + Lomb has a large eye-care portfolio,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_xacduro,0,infectious,"Innoviva already had Giapreza and Xerava (La Jolla, 2022) plus royalties",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_inpefa,1,other,"Lexicon sold Xermelo in 2020, so Inpefa was its only product",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_xdemvy,1,other,First FDA-approved product of Tarsus,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_zurzuvae,0,neuro_psych,Sage already had Zulresso (2019),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_aphexda,1,oncology,First FDA-approved product of BioLineRx (stem-cell mobilization in myeloma),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_pombiliti,0,heme_rare,Amicus already marketed Galafold,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_agamree,0,neuro_psych,Catalyst already marketed Firdapse and Fycompa,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_loqtorzi,0,oncology,"Coherus already marketed Udenyca, Cimerli, Yusimry",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_fruzaqla,0,oncology,"HUTCHMED already sold Elunate, Sulanda, Orpathys in China",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_defencath,1,infectious,CorMedix's only product (same drug sold as Neutrolin in EU),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_ogsiveo,1,oncology,First FDA-approved product of SpringWorks,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2023_wainua,0,neuro_psych,"Ionis already had Tegsedi, Waylivra and Spinraza royalties",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_zelsuvmi,0,infectious,"Ligand has a large royalty portfolio (Captisol, Kyprolis, etc.)",0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_rezdiffra,1,other,First FDA-approved product of Madrigal,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_vafseo,0,other,Akebia already marketed Auryxia,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_anktiva,1,oncology,First FDA-approved product of ImmunityBio,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_ojemda,1,oncology,First FDA-approved product of Day One,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_xolremdi,1,heme_rare,First FDA-approved product of X4,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_rytelo,1,oncology,First FDA-approved product of Geron,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_iqirvo,1,other,First approved product of Genfit (licensor; Ipsen markets it),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_ohtuvayre,1,other,First FDA-approved product of Verona,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_yorvipath,0,heme_rare,Ascendis already marketed Skytrofa,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_niktimvo,1,heme_rare,First FDA-approved product of Syndax (cGVHD; Revuforj came Nov 2024),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_miplyffa,0,heme_rare,Zevra already had Olpruva (2022) and Apadaz,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_orlynvah,1,infectious,First FDA-approved product of Iterum,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_revuforj,0,oncology,Syndax already had Niktimvo approved (Aug 2024; launched Jan 2025),1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_ziihera,0,oncology,Jazz is the listed firm; Jazz has a large portfolio (Zymeworks is the partner),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_attruby,1,other,"BridgeBio had divested Nulibry and Truseltiq by 2022, so Attruby was its only product",1,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_bizengri,1,oncology,First FDA-approved product of Merus,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_unloxcyt,1,oncology,First FDA-approved product of Checkpoint,0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history
+2024_tryngolza,0,heme_rare,Ionis already had Wainua (2023),0,Company 10-K for the fiscal year before approval; Drugs@FDA / Purple Book applicant history

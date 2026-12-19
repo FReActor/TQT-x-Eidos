@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+matplotlib>=3.8
+yfinance>=0.2.40
+psycopg[binary]>=3.1   # only for data_prep/wrds_fetch.py (needs a WRDS account)
+scipy>=1.11            # optional: exact t p-values

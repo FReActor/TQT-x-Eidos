@@ -1,0 +1,10 @@
+data/
+!data/README.md
+__pycache__/
+*.pyc
+.env
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+out/
+.DS_Store
