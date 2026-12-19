@@ -76,7 +76,7 @@ python fig_paper.py <drugs workbook.xlsx> --market-model
 ```
 
 The drugs workbook (one row per approval: ticker, event date, market cap, indication, CAR from draft 1)
-is the team's working spreadsheet and is not included yet. Python 3.10+.
+is the team's working spreadsheet and is not part of this repository. Python 3.10+.
 
 ## Team
 
