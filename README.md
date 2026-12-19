@@ -5,7 +5,7 @@ penalizes companies whose pivotal trials under-represent the patients the drug i
 
 A student research project from the **TQT (Triton Quantitative Trading) x Eidos** collaboration at UC San Diego.
 
-**Paper:** [Who Gets Tested, and Does Wall Street Care? Clinical Trial Representation and Market Reactions to FDA Drug Approvals](paper/Who_Gets_Tested_TQT_x_Eidos.pdf) (PDF, 8 pages)
+**Read the paper 👉 [paper](paper/Who_Gets_Tested_TQT_x_Eidos.pdf)**
 
 ## Question
 
